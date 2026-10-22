@@ -34,14 +34,19 @@ data class Resource(
     fun applyPatch(
         newName: String?,
         newDescription: String?,
+        now: Instant = Instant.now(),
     ): Resource {
-        val updated =
-            this.copy(
-                name = newName ?: this.name,
-                description = newDescription ?: this.description,
-                updatedAt = Instant.now(),
+        val updatedName = newName?.trim() ?: this.name
+        val updatedDescription = newDescription?.trim() ?: this.description
+
+        return if (updatedName == this.name && updatedDescription == this.description) {
+            this
+        } else {
+            copy(
+                name = updatedName,
+                description = updatedDescription,
+                updatedAt = now
             )
-        require(updated.name.isNotBlank()) { "Resource name cannot be blank." }
-        return updated
+        }
     }
 }
