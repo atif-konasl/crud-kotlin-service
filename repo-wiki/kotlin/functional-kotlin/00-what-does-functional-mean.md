@@ -114,6 +114,8 @@ Zero mocks, zero flakiness, and nanosecond-accurate boundary verification.
 
 ## 3. Pillar 2: Expressions Instead of Mutable `var` Buckets
 
+> 📖 **Want the full step-by-step breakdown?** Read the dedicated deep dive: [**01-expressions-vs-statements-and-var-buckets.md**](file:///Users/atifanowar/Workspace/interview/crud-kotlin-service/repo-wiki/kotlin/functional-kotlin/01-expressions-vs-statements-and-var-buckets.md).
+
 Wait—does using a local `var` inside a function make the function impure to the outside world?
 **No!** Strictly speaking, if a `var` stays inside the function, callers can't see it.
 

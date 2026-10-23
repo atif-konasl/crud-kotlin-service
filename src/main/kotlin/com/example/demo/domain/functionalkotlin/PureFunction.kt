@@ -1,4 +1,4 @@
-package com.example.demo.domain.kotlinlearning
+package com.example.demo.domain.functionalkotlin
 
 import java.time.Instant
 import java.time.Duration

@@ -1,4 +1,4 @@
-package com.example.demo.domain.kotlinlearning
+package com.example.demo.domain.functionalkotlin
 
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
